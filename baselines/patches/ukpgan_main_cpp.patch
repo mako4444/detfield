@@ -1,0 +1,10 @@
+--- a/sdv_src/main.cpp
++++ b/sdv_src/main.cpp
+@@ -9,7 +9,8 @@
+ */
+ 
+ #include <chrono>
+-#include <pcl/io/ply_io.h>
++#include <pcl/point_types.h>
++#include <pcl/point_cloud.h>
+ #include "core.h"
