@@ -2,9 +2,9 @@
 
 Code for the experiments of Chapter 3, *Learning Image Detectability as a Continuous
 3D Field*, of the PhD thesis *Image Detectability as 3D Saliency for Visual Localization*
-(Han Sun). DetField predicts, for every location on a point cloud, how
-likely a 2D detector is to respond there in an image. The scripts below reproduce
-the experiments of the chapter.
+(Han Sun). The chapter is based on the paper https://arxiv.org/abs/2611.34108.
+DetField predicts, for every location on a point cloud, how likely a 2D detector is to
+respond there in an image. The scripts below reproduce the experiments of the chapter.
 
 ## Setup
 
@@ -28,7 +28,13 @@ curl -L -o weights/d2_tf.pth https://dusmanu.com/files/d2-net/d2_tf.pth
 
 ## Data
 
-Download the data folder of this repository and place it at `data/`. It contains
+The data is on Zenodo, https://doi.org/10.5281/zenodo.24571289. From the repository root,
+
+```bash
+bash scripts/download_data.sh
+```
+
+downloads the archives (2.5 GB), checks them and unpacks them into `data/`, which then contains
 
 | Folder | Content |
 |---|---|
